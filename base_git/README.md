@@ -6,8 +6,8 @@ This image is based on [base image](/base) and comes with git installed.
 
 
 Packages installed:
-- git (1:2.53.0-1ubuntu1.1)
-- ca-certificates (20260816ubuntu0.26.04.2)
+- git (1:2.53.0-1ubuntu1.2)
+- ca-certificates (20261130ubuntu0.26.04.1)
 - openssl (3.5.5-1ubuntu3.7)
 
 Additional features:

@@ -9,18 +9,30 @@
   "required_repositories": {
     "name": "nodejs",
     "apt_sources": {
-      "types": ["deb"],
-      "uris": ["http://packages.windmaker.net/nodejs"],
-      "suites": ["any"],
-      "components": ["main"],
-      "architectures": ["amd64"],
+      "types": [
+        "deb"
+      ],
+      "uris": [
+        "http://packages.windmaker.net/nodejs"
+      ],
+      "suites": [
+        "any"
+      ],
+      "components": [
+        "main"
+      ],
+      "architectures": [
+        "amd64"
+      ],
       "gpg_keyring": "/etc/apt/keyrings/windmaker.gpg"
     },
     "gpg_keyring": {
       "name": "windmaker",
       "content": {
         "type": "url",
-        "data": ["http://packages.windmaker.net/WINDMAKER-GPG-KEY.pub"]
+        "data": [
+          "http://packages.windmaker.net/WINDMAKER-GPG-KEY.pub"
+        ]
       }
     }
   },
@@ -33,7 +45,7 @@
   "packages": [
     {
       "name": "nodejs",
-      "version": "26.13.1-1nodesource1"
+      "version": "26.14.0-1nodesource1"
     }
   ]
 }

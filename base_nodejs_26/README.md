@@ -6,7 +6,7 @@ This image is based on Limani base image, and comes with nodejs 26 installed.
 
 
 Packages installed:
-- nodejs (26.13.1-1nodesource1)
+- nodejs (26.14.0-1nodesource1)
 
 Additional features:
 - Adds repo `http://packages.windmaker.net/nodejs any main`
