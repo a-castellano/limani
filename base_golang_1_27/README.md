@@ -19,7 +19,7 @@ Packages installed:
 - bind9-host (1:9.20.24-1ubuntu0.5)
 - ca-certificates (20261130ubuntu0.26.04.1)
 - dh-golang (1.63build1)
-- openssl (3.5.5-1ubuntu3.7)
+- openssl (3.5.5-1ubuntu3.8)
 
 Additional features:
 - Symlink for go binary and DEBEMAIL/DEBFULLNAME in bashrc

@@ -89,7 +89,7 @@
     },
     {
       "name": "openssl",
-      "version": "3.5.5-1ubuntu3.7"
+      "version": "3.5.5-1ubuntu3.8"
     }
   ],
   "exposed_ports": [

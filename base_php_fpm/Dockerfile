@@ -28,7 +28,7 @@ RUN \
     php8.5-readline=8.5.4-0ubuntu1.6 \
     ca-certificates=20261130ubuntu0.26.04.1 \
     php8.5-redis=6.2.0-1ubuntu1 \
-    openssl=3.5.5-1ubuntu3.7 \
+    openssl=3.5.5-1ubuntu3.8 \
     --no-install-recommends && \
   apt-get purge -qq -o=Dpkg::Use-Pty=0 -y gnupg wget  && \
   apt-get autoremove -qq -o=Dpkg::Use-Pty=0 -y && \

@@ -8,7 +8,7 @@
 Packages installed:
 - curl (8.18.0-1ubuntu2.8)
 - ca-certificates (20261130ubuntu0.26.04.1)
-- openssl (3.5.5-1ubuntu3.7)
+- openssl (3.5.5-1ubuntu3.8)
 
 Additional features:
 - openssl and ca-certificates packages mat not be required but requests over https sites might fail.
