@@ -1,4 +1,4 @@
-image: harbor.windmaker.net/limani/base_docker:latest
+image: harbor.windmaker.net/limani/base_docker:202612051128
 
 stages:
   - build_base
