@@ -1,5 +1,5 @@
 # Dockerfile generated using karavomarangos - https://git.windmaker.net/a-castellano/karavomarangos
-ARG BASE_IMAGE=ubuntu:resolute
+ARG BASE_IMAGE=harbor.windmaker.net/dockerhub/ubuntu:resolute
 FROM $BASE_IMAGE
 
 MAINTAINER Álvaro Castellano Vela <alvaro@windmaker.net>
