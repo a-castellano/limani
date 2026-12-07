@@ -1,6 +1,6 @@
 {
   "name": "base",
-  "base_image": "ubuntu:resolute",
+  "base_image": "harbor.windmaker.net/dockerhub/ubuntu:resolute",
   "maintainer": {
     "name": "Álvaro",
     "surname": "Castellano Vela",
