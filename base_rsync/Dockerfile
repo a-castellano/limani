@@ -10,6 +10,7 @@ RUN \
   apt-get install -qq -o=Dpkg::Use-Pty=0 -y \
     rsync=3.5.2+ds1-2ubuntu0.26.04.1 \
     git-crypt=0.8.0-1 \
+    openssh-client=1:10.2p1-2ubuntu3.8 \
     --no-install-recommends && \
   apt-get purge -qq -o=Dpkg::Use-Pty=0 -y gnupg wget ca-certificates && \
   apt-get autoremove -qq -o=Dpkg::Use-Pty=0 -y && \

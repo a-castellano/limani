@@ -21,7 +21,7 @@ Docker manifests of images used by one or more of my personal projects.
 - [base_docker](/base_docker): base image with Docker utils installed (docker-ce and docker-ce-cli 5:29.10.1-1~ubuntu.26.04~resolute, containerd.io 2.4.2-4~ubuntu.26.04~resolute, docker-buildx-plugin 0.39.1-1~ubuntu.26.04~resolute, docker-build 0.5-1, git-crypt 0.8.0-1, ca-certificates 20261130ubuntu0.26.04.1).
 - [base_git](/base_git): base image with git (1:2.53.0-1ubuntu1.2), ca-certificates (20261130ubuntu0.26.04.1), and openssl (3.5.5-1ubuntu3.8).
 - [base_openssl](/base_openssl): base image with openssl (3.5.5-1ubuntu3.8) and ca-certificates (20261130ubuntu0.26.04.1) installed.
-- [base_rsync](/base_rsync): base image with rsync (3.5.2+ds1-2ubuntu0.26.04.1) and git-crypt (0.8.0-1).
+- [base_rsync](/base_rsync): base image with rsync (3.5.2+ds1-2ubuntu0.26.04.1), openssh-client (1:10.2p1-2ubuntu3.8), and git-crypt (0.8.0-1).
 - [base_golang_1_26](/base_golang_1_26): image based on base_deb_builder containing Go 1.26 (golang-1.26 and golang-1.26-go 1.26.10-1longsleep1+jammy), dh-golang (1.63build1), nfpm (2.49.0), make (4.4.1-3), clang (1:21.1.6-71), git-crypt (0.8.0-1), and related packaging utils.
 - [base_golang_1_27](/base_golang_1_27): image based on base_deb_builder containing Go 1.27 (golang-1.27 and golang-1.27-go 1.27.4-1longsleep1+jammy), dh-golang (1.63build1), nfpm (2.49.0), make (4.4.1-3), clang (1:21.1.6-71), git-crypt (0.8.0-1), and related packaging utils.
 - [base_nodejs_26](/base_nodejs_26): base image with Node.js 26 from the Windmaker nodejs repository (nodejs 26.15.0-1nodesource1).
