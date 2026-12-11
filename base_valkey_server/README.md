@@ -6,7 +6,7 @@ This image is based on [base image](/base) and comes with percona-valkey-server 
 
 
 Packages installed:
-- percona-valkey-server (1:9.1.4-1.resolute)
+- percona-valkey-server (1:9.1.5-1.resolute)
 
 Additional features:
 - Exposes port 6379.
