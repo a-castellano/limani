@@ -236,3 +236,11 @@ build_base_logrotate:
     - docker-build
   dependencies:
     - build_base_image
+build_base_rsync_image:
+  stage: build_base_inherited_images
+  script:
+    - export IMAGE_NAME=base_rsync
+    - export IS_BASE_IMAGE=0
+    - docker-build
+  dependencies:
+    - build_base_image

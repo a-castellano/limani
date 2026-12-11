@@ -1,0 +1,23 @@
+{
+  "name": "base_rsync",
+  "base_image": "harbor.windmaker.net/limani/base",
+  "maintainer": {
+    "name": "Álvaro",
+    "surname": "Castellano Vela",
+    "email": "alvaro@windmaker.net"
+  },
+  "packages": [
+    {
+      "name": "rsync",
+      "version": "3.5.2+ds1-2ubuntu0.26.04.1"
+    },
+    {
+      "name": "git-crypt",
+      "version": "0.8.0-1"
+    }
+  ],
+  "readme": {
+    "description": "This image is based on [base image](/base) and comes with rsync installed.",
+    "additional_features": []
+  }
+}
