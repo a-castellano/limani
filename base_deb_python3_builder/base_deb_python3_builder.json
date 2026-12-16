@@ -33,7 +33,7 @@
     },
     {
       "name": "python3-setuptools",
-      "version": "78.1.1-0.1build1"
+      "version": "78.1.1-0.1ubuntu0.26.04.1"
     },
     {
       "name": "python3-pip",

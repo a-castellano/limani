@@ -25,7 +25,7 @@
     },
     {
       "name": "dpkg-dev",
-      "version": "1.23.7ubuntu1"
+      "version": "1.23.7ubuntu1.1"
     }
   ],
   "extra_commands": [

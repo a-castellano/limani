@@ -6,7 +6,7 @@ This image is based on base and comes with nginx installed.
 
 
 Packages installed:
-- nginx-full (1.28.3-2ubuntu1.14)
+- nginx-full (1.28.3-2ubuntu1.16)
 - ca-certificates (20261130ubuntu0.26.04.1)
 - openssl (3.5.5-1ubuntu3.8)
 
