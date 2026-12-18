@@ -18,7 +18,7 @@ RUN \
   apt-get update -qq && \
   apt-get install -qq -o=Dpkg::Use-Pty=0 -y \
     git=1:2.53.0-1ubuntu1.2 \
-    nfpm=2.49.0 \
+    nfpm=2.49.2 \
     golang-golang-x-sys-dev=0.38.0-1 \
     sudo=1.9.17p2-1ubuntu3.3 \
     libclang-rt-18-dev=1:18.1.8-20ubuntu8 \

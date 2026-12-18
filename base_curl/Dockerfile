@@ -8,7 +8,7 @@ MAINTAINER Álvaro Castellano Vela <alvaro@windmaker.net>
 RUN \
   apt-get update -qq && \
   apt-get install -qq -o=Dpkg::Use-Pty=0 -y \
-    curl=8.18.0-1ubuntu2.8 \
+    curl=8.18.0-1ubuntu2.9 \
     ca-certificates=20261130ubuntu0.26.04.1 \
     openssl=3.5.5-1ubuntu3.8 \
     --no-install-recommends && \

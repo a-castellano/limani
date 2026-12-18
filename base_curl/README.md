@@ -6,7 +6,7 @@
 
 
 Packages installed:
-- curl (8.18.0-1ubuntu2.8)
+- curl (8.18.0-1ubuntu2.9)
 - ca-certificates (20261130ubuntu0.26.04.1)
 - openssl (3.5.5-1ubuntu3.8)
 

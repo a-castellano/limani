@@ -10,7 +10,7 @@ RUN \
   apt-get update -qq && \
   apt-get install -qq -o=Dpkg::Use-Pty=0 -y \
     rsync=3.5.2+ds1-2ubuntu0.26.04.1 \
-    hugo=0.170.1 \
+    hugo=0.172.4 \
     ca-certificates=20261130ubuntu0.26.04.1 \
     openssh-client=1:10.2p1-2ubuntu3.8 \
     openssl=3.5.5-1ubuntu3.8 \
